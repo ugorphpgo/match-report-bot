@@ -1,0 +1,453 @@
+{
+  "top_events": [
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 1146230,
+      "home_team_name": "Coventry",
+      "away_team_id": 49291,
+      "away_team_name": "Ipswich",
+      "date": "2026-12-01T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 246723,
+      "home_team_name": "Vissel Kobe",
+      "away_team_id": 805830,
+      "away_team_name": "Newcastle Jets",
+      "date": "2026-12-01T10:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 2352948,
+      "home_team_name": "Pohang Steelers",
+      "away_team_id": 712220,
+      "away_team_name": "SHANGHAI SIPG",
+      "date": "2026-12-01T10:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 239915,
+      "home_team_name": "Kashiwa Reysol",
+      "away_team_id": 13957184,
+      "away_team_name": "Công An Nhân Dân",
+      "date": "2026-12-01T10:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 2147857,
+      "home_team_name": "Johor Darul Ta'zim FC",
+      "away_team_id": 2341034,
+      "away_team_name": "Daejeon Hana Citizen",
+      "date": "2026-12-01T12:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 2366564,
+      "home_team_name": "Buriram United",
+      "away_team_id": 257786,
+      "away_team_name": "Kyoto Sanga",
+      "date": "2026-12-01T12:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 15251,
+      "league_name": "AFC Champions League",
+      "home_team_id": 707114,
+      "home_team_name": "Beijing Guoan",
+      "away_team_id": 2363160,
+      "away_team_name": "Ratchaburi",
+      "date": "2026-12-01T12:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 17804,
+      "league_name": "CAF Confederation Cup",
+      "home_team_id": 770088,
+      "home_team_name": "CR Belouizdad",
+      "away_team_id": 15254108,
+      "away_team_name": "AC Douane",
+      "date": "2026-12-01T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 147156,
+      "league_name": "First League",
+      "home_team_id": 582017,
+      "home_team_name": "Dunav Ruse",
+      "away_team_id": 726687,
+      "away_team_name": "CSKA Sofia",
+      "date": "2026-12-01T16:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 5260815,
+      "home_team_name": "Ironi Tiberias",
+      "away_team_id": 3820923,
+      "away_team_name": "Hapoel Ramat Gan",
+      "date": "2026-12-01T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 3826029,
+      "home_team_name": "Maccabi Petah Tikva",
+      "away_team_id": 3820072,
+      "away_team_name": "Hapoel Petah Tikva",
+      "date": "2026-12-01T17:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 3818370,
+      "home_team_name": "Hapoel Katamon Jerusalem",
+      "away_team_id": 1918087,
+      "away_team_name": "Hapoel Haifa",
+      "date": "2026-12-01T17:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 3838794,
+      "home_team_name": "Ironi Kiryat Shmona",
+      "away_team_id": 514788,
+      "away_team_name": "Maccabi Tel Aviv",
+      "date": "2026-12-01T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 479897,
+      "home_team_name": "Hapoel Beer Sheva",
+      "away_team_id": 3814115,
+      "away_team_name": "Bnei Sakhnin",
+      "date": "2026-12-01T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 3831135,
+      "home_team_name": "Hapoel Tel Aviv",
+      "away_team_id": 3834539,
+      "away_team_name": "Maccabi Netanya",
+      "date": "2026-12-01T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 279061,
+      "league_name": "Erovnuli Liga",
+      "home_team_id": 2980986,
+      "home_team_name": "Saburtalo",
+      "away_team_id": 600739,
+      "away_team_name": "Dinamo Batumi",
+      "date": "2026-12-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 279061,
+      "league_name": "Erovnuli Liga",
+      "home_team_id": 2978433,
+      "home_team_name": "Dila",
+      "away_team_id": 8525251,
+      "away_team_name": "Samgurali",
+      "date": "2026-12-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7760202,
+      "home_team_name": "Wathba",
+      "away_team_id": 23206703,
+      "away_team_name": "Damascus Al-ahli",
+      "date": "2026-12-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 271402,
+      "league_name": "First Division",
+      "home_team_id": 523298,
+      "home_team_name": "AEK Larnaca",
+      "away_team_id": 2890780,
+      "away_team_name": "AEL",
+      "date": "2026-12-01T17:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 276508,
+      "league_name": "I-League",
+      "home_team_id": 2952903,
+      "home_team_name": "Real Kashmir",
+      "away_team_id": 24305344,
+      "away_team_name": "Samaleswari Sc",
+      "date": "2026-12-01T10:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 276508,
+      "league_name": "I-League",
+      "home_team_id": 22061257,
+      "home_team_name": "Chanmari",
+      "away_team_id": 13263619,
+      "away_team_name": "Mohammedan SC",
+      "date": "2026-12-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 18125382,
+      "home_team_name": "Mali U17",
+      "away_team_id": 17865827,
+      "away_team_name": "Dominican Republic U17",
+      "date": "2026-12-01T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 10639135,
+      "home_team_name": "Australia U17",
+      "away_team_id": 10653602,
+      "away_team_name": "Senegal U17",
+      "date": "2026-12-01T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 10648496,
+      "home_team_name": "Korea Republic U17",
+      "away_team_id": 10647645,
+      "away_team_name": "Japan U17",
+      "date": "2026-12-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 15299211,
+      "home_team_name": "Serbia U17",
+      "away_team_id": 18253883,
+      "away_team_name": "China PR U17",
+      "date": "2026-12-01T13:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 15281340,
+      "home_team_name": "Greece U17",
+      "away_team_id": 10643390,
+      "away_team_name": "Ecuador U17",
+      "date": "2026-12-01T14:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 21972753,
+      "home_team_name": "Egypt U17",
+      "away_team_id": 17469261,
+      "away_team_name": "Colombia U17",
+      "date": "2026-12-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 18053047,
+      "home_team_name": "Venezuela U17",
+      "away_team_id": 18122829,
+      "away_team_name": "Algeria U17",
+      "date": "2026-12-01T15:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 500321,
+      "league_name": "World Cup - U17",
+      "home_team_id": 10644241,
+      "home_team_name": "France U17",
+      "away_team_id": 21974455,
+      "away_team_name": "Uganda U17",
+      "date": "2026-12-01T15:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 14403108,
+      "home_team_name": "Bolivia Women",
+      "away_team_id": 14420128,
+      "away_team_name": "Uruguay Women",
+      "date": "2026-11-30T23:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1477269,
+      "home_team_name": "Thailand Women",
+      "away_team_id": 19190834,
+      "away_team_name": "Malawi Women",
+      "date": "2026-12-01T07:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 16221695,
+      "home_team_name": "England U19 Women",
+      "away_team_id": 23060331,
+      "away_team_name": "Denmark U19 Women",
+      "date": "2026-12-01T10:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 12307946,
+      "home_team_name": "Myanmar Women",
+      "away_team_id": 15230280,
+      "away_team_name": "Hong Kong Women",
+      "date": "2026-12-01T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 15227727,
+      "home_team_name": "Singapore Women",
+      "away_team_id": 15220919,
+      "away_team_name": "Bangladesh Women",
+      "date": "2026-12-01T11:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1467057,
+      "home_team_name": "China Women",
+      "away_team_id": 1490885,
+      "away_team_name": "Albania Women",
+      "date": "2026-12-01T11:35:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1497693,
+      "home_team_name": "Türkiye Women",
+      "away_team_id": 1479822,
+      "away_team_name": "Cameroon Women",
+      "date": "2026-12-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1471312,
+      "home_team_name": "South Korea Women",
+      "away_team_id": 1513011,
+      "away_team_name": "Belgium Women",
+      "date": "2026-12-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1476418,
+      "home_team_name": "Ivory Coast Women",
+      "away_team_id": 15541746,
+      "away_team_name": "Senegal Women",
+      "date": "2026-12-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 1513862,
+      "home_team_name": "Northern Ireland Women",
+      "away_team_id": 1502799,
+      "away_team_name": "Greece Women",
+      "date": "2026-12-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 567550,
+      "league_name": "Friendlies Women",
+      "home_team_id": 12307095,
+      "home_team_name": "Morocco Women",
+      "away_team_id": 15543448,
+      "away_team_name": "Venezuela Women",
+      "date": "2026-12-01T19:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
