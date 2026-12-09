@@ -1,0 +1,532 @@
+{
+  "top_events": [
+    {
+      "league_id": 119924,
+      "league_name": "La Liga",
+      "home_team_id": 679031,
+      "home_team_name": "Elche",
+      "away_team_id": 456920,
+      "away_team_name": "Sevilla FC",
+      "date": "2026-12-11T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 67162,
+      "league_name": "Bundesliga",
+      "home_team_id": 149709,
+      "home_team_name": "Hamburger SV",
+      "away_team_id": 148858,
+      "away_team_name": "FC Schalke 04",
+      "date": "2026-12-11T19:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 115669,
+      "league_name": "Serie A",
+      "home_team_id": 421178,
+      "home_team_name": "Udinese",
+      "away_team_id": 436496,
+      "away_team_name": "Frosinone",
+      "date": "2026-12-11T19:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 52695,
+      "league_name": "Ligue 1",
+      "home_team_id": 92692,
+      "home_team_name": "Auxerre",
+      "away_team_id": 82480,
+      "away_team_name": "Toulouse",
+      "date": "2026-12-11T19:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 173537,
+      "league_name": "Süper Lig",
+      "home_team_id": 5398677,
+      "home_team_name": "Yeni Çorumspor",
+      "away_team_id": 3046513,
+      "away_team_name": "Amed",
+      "date": "2026-12-11T17:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 223746,
+      "league_name": "Liga MX",
+      "home_team_id": 1953829,
+      "home_team_name": "Cruz Azul",
+      "away_team_id": 1939362,
+      "away_team_name": "Guadalajara Chivas",
+      "date": "2026-12-11T02:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "top",
+      "top": true,
+      "top_reason": "pair"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 632226,
+      "home_team_name": "Genk",
+      "away_team_id": 222044,
+      "away_team_name": "OH Leuven",
+      "date": "2026-12-11T19:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 80778,
+      "league_name": "Primeira Liga",
+      "home_team_id": 203322,
+      "home_team_name": "Académico Viseu",
+      "away_team_id": 205024,
+      "away_team_name": "Arouca",
+      "date": "2026-12-11T20:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 17804,
+      "league_name": "CAF Confederation Cup",
+      "home_team_id": 770088,
+      "home_team_name": "CR Belouizdad",
+      "away_team_id": 4437047,
+      "away_team_name": "Red Arrows",
+      "date": "2026-12-11T00:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 807532,
+      "home_team_name": "Adelaide United",
+      "away_team_id": 13233834,
+      "away_team_name": "Macarthur FC",
+      "date": "2026-12-11T08:40:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 800724,
+      "home_team_name": "Perth Glory",
+      "away_team_id": 804979,
+      "away_team_name": "Melbourne City",
+      "date": "2026-12-11T10:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 186302,
+      "league_name": "Bundesliga",
+      "home_team_id": 1191333,
+      "home_team_name": "Austria Lustenau",
+      "away_team_id": 913056,
+      "away_team_name": "TSV Hartberg",
+      "date": "2026-12-11T18:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 90990,
+      "league_name": "Ekstraklasa",
+      "home_team_id": 290975,
+      "home_team_name": "Wisla Plock",
+      "away_team_id": 2971625,
+      "away_team_name": "Raków Częstochowa",
+      "date": "2026-12-11T17:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 90990,
+      "league_name": "Ekstraklasa",
+      "home_team_id": 289273,
+      "home_team_name": "Legia Warszawa",
+      "away_team_id": 296932,
+      "away_team_name": "Pogoń Szczecin",
+      "date": "2026-12-11T19:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 241617,
+      "league_name": "Liga I",
+      "home_team_id": 2212533,
+      "home_team_name": "Universitatea Cluj",
+      "away_team_id": 1912130,
+      "away_team_name": "CFR 1907 Cluj",
+      "date": "2026-12-11T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 58652,
+      "home_team_name": "Bolton",
+      "away_team_id": 1564071,
+      "away_team_name": "Wrexham",
+      "date": "2026-12-11T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 206726,
+      "league_name": "Liga Pro",
+      "home_team_id": 989646,
+      "home_team_name": "Mushuc Runa",
+      "away_team_id": 982838,
+      "away_team_name": "Deportivo Cuenca",
+      "date": "2026-12-11T20:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 326717,
+      "league_name": "Ligat Ha'al",
+      "home_team_id": 3820072,
+      "home_team_name": "Hapoel Petah Tikva",
+      "away_team_id": 5260815,
+      "away_team_name": "Ironi Tiberias",
+      "date": "2026-12-11T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 565848,
+      "league_name": "Superliga",
+      "home_team_id": 3517116,
+      "home_team_name": "Feronikeli",
+      "away_team_id": 12248376,
+      "away_team_name": "Drenica Skënderaj",
+      "date": "2026-12-11T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 138646,
+      "league_name": "Primera División",
+      "home_team_id": 1742781,
+      "home_team_name": "Sporting San Jose",
+      "away_team_id": 698604,
+      "away_team_name": "CS Cartaginés",
+      "date": "2026-12-11T02:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 290124,
+      "league_name": "V.League 1",
+      "home_team_id": 3127358,
+      "home_team_name": "Nam Định",
+      "away_team_id": 3130762,
+      "away_team_name": "Song Lam Nghệ An",
+      "date": "2026-12-11T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 290124,
+      "league_name": "V.League 1",
+      "home_team_id": 3133315,
+      "home_team_name": "Viettel",
+      "away_team_id": 3123954,
+      "away_team_name": "Ha Noi FC",
+      "date": "2026-12-11T12:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 645842,
+      "league_name": "Premier Division",
+      "home_team_id": 13728265,
+      "home_team_name": "Europa Point",
+      "away_team_id": 13730818,
+      "away_team_name": "Lynx FC",
+      "date": "2026-12-11T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 53546,
+      "league_name": "Ligue 2",
+      "home_team_id": 71417,
+      "home_team_name": "Nantes",
+      "away_team_id": 2563996,
+      "away_team_name": "Annecy",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 53546,
+      "league_name": "Ligue 2",
+      "home_team_id": 87586,
+      "home_team_name": "Nancy",
+      "away_team_id": 85033,
+      "away_team_name": "Clermont Foot",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 53546,
+      "league_name": "Ligue 2",
+      "home_team_id": 369267,
+      "home_team_name": "Laval",
+      "away_team_id": 1110488,
+      "away_team_name": "Dunkerque",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 53546,
+      "league_name": "Ligue 2",
+      "home_team_id": 77374,
+      "home_team_name": "Guingamp",
+      "away_team_id": 76523,
+      "away_team_name": "Dijon",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 53546,
+      "league_name": "Ligue 2",
+      "home_team_id": 1106233,
+      "home_team_name": "Boulogne",
+      "away_team_id": 1107935,
+      "away_team_name": "Rodez",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 68013,
+      "league_name": "2. Bundesliga",
+      "home_team_id": 153113,
+      "home_team_name": "FC Magdeburg",
+      "away_team_id": 146305,
+      "away_team_name": "FC Nurnberg",
+      "date": "2026-12-11T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 68013,
+      "league_name": "2. Bundesliga",
+      "home_team_id": 160772,
+      "home_team_name": "Arminia Bielefeld",
+      "away_team_id": 634779,
+      "away_team_name": "FC Kaiserslautern",
+      "date": "2026-12-11T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 120775,
+      "league_name": "Segunda División",
+      "home_team_id": 616057,
+      "home_team_name": "Almería",
+      "away_team_id": 615206,
+      "away_team_name": "Albacete",
+      "date": "2026-12-11T19:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 3175014,
+      "home_team_name": "Vlašim",
+      "away_team_id": 3162249,
+      "away_team_name": "Dukla Praha",
+      "date": "2026-12-11T10:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 38228,
+      "league_name": "FA WSL",
+      "home_team_id": 4169833,
+      "home_team_name": "Tottenham Hotspur Women",
+      "away_team_id": 13107886,
+      "away_team_name": "Charlton Athletic Women",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 38228,
+      "league_name": "FA WSL",
+      "home_team_id": 1579389,
+      "home_team_name": "Everton Women",
+      "away_team_id": 1575134,
+      "away_team_name": "Arsenal Women",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 55248,
+      "league_name": "Feminine Division 1",
+      "home_team_id": 1427060,
+      "home_team_name": "Paris FC Women",
+      "away_team_id": 1424507,
+      "away_team_name": "Marseille Women",
+      "date": "2026-12-11T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [
+    {
+      "league_id": 68864,
+      "league_name": "3. Liga",
+      "home_team_id": 1379404,
+      "home_team_name": "FC Viktoria Koln",
+      "away_team_id": 135242,
+      "away_team_name": "Fortuna Düsseldorf",
+      "date": "2026-12-11T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 70566,
+      "league_name": "Frauen Bundesliga",
+      "home_team_id": 1583644,
+      "home_team_name": "Bayern Munich Women",
+      "away_team_id": 17435221,
+      "away_team_name": "Nürnberg",
+      "date": "2026-12-11T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 170984,
+      "home_team_name": "Vitesse",
+      "away_team_id": 361608,
+      "away_team_name": "Helmond Sport",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 353098,
+      "home_team_name": "Roda",
+      "away_team_id": 359055,
+      "away_team_name": "Den Bosch",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 360757,
+      "home_team_name": "FC OSS",
+      "away_team_id": 359906,
+      "away_team_name": "FC Eindhoven",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 365012,
+      "home_team_name": "Jong Utrecht",
+      "away_team_id": 355651,
+      "away_team_name": "Waalwijk",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 356502,
+      "home_team_name": "Jong AZ",
+      "away_team_id": 173537,
+      "away_team_name": "NAC Breda",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 362459,
+      "home_team_name": "Jong Ajax",
+      "away_team_id": 351396,
+      "away_team_name": "MVV Maastricht",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 176090,
+      "home_team_name": "Heracles",
+      "away_team_id": 354800,
+      "away_team_name": "FC Volendam",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 177792,
+      "home_team_name": "Emmen",
+      "away_team_id": 350545,
+      "away_team_name": "Jong PSV",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 170133,
+      "home_team_name": "De Graafschap",
+      "away_team_id": 348843,
+      "away_team_name": "Dordrecht",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 76523,
+      "league_name": "Eerste Divisie",
+      "home_team_id": 357353,
+      "home_team_name": "Almere City",
+      "away_team_id": 174388,
+      "away_team_name": "VVV Venlo",
+      "date": "2026-12-11T19:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
