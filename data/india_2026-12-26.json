@@ -1,0 +1,488 @@
+{
+  "top_events": [
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 29718,
+      "home_team_name": "Newcastle United",
+      "away_team_id": 43334,
+      "away_team_name": "Manchester City",
+      "date": "2026-12-26T20:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "top",
+      "top": true,
+      "top_reason": "pair"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 55248,
+      "home_team_name": "Hull City",
+      "away_team_id": 34824,
+      "away_team_name": "Liverpool",
+      "date": "2026-12-26T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "top"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 40781,
+      "home_team_name": "Tottenham",
+      "away_team_id": 30569,
+      "away_team_name": "Bournemouth",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 39079,
+      "home_team_name": "Everton",
+      "away_team_id": 635630,
+      "away_team_name": "Sunderland",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 56950,
+      "home_team_name": "Aston Villa",
+      "away_team_id": 54397,
+      "away_team_name": "Leeds",
+      "date": "2026-12-26T12:30:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 49291,
+      "home_team_name": "Ipswich",
+      "away_team_id": 47589,
+      "away_team_name": "Brentford",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 31420,
+      "home_team_name": "Fulham",
+      "away_team_id": 44185,
+      "away_team_name": "Brighton",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 485003,
+      "home_team_name": "Club Brugge KV",
+      "away_team_id": 627120,
+      "away_team_name": "Charleroi",
+      "date": "2026-12-26T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 625418,
+      "home_team_name": "Kortrijk",
+      "away_team_id": 631375,
+      "away_team_name": "Cercle Brugge",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 222044,
+      "home_team_name": "OH Leuven",
+      "away_team_id": 222895,
+      "away_team_name": "KVC Westerlo",
+      "date": "2026-12-26T17:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 624567,
+      "home_team_name": "Standard Liege",
+      "away_team_id": 1186227,
+      "away_team_name": "Union Saint-Gilloise",
+      "date": "2026-12-26T19:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 123328,
+      "league_name": "Jupiler Pro League",
+      "home_team_id": 5023386,
+      "home_team_name": "RAAL La Louvière",
+      "away_team_id": 628822,
+      "away_team_name": "Waasland-Beveren",
+      "date": "2026-12-26T19:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 799873,
+      "home_team_name": "Western Sydney Wanderers",
+      "away_team_id": 805830,
+      "away_team_name": "Newcastle Jets",
+      "date": "2026-12-26T08:40:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 153113,
+      "league_name": "Premiership",
+      "home_team_id": 220342,
+      "home_team_name": "ST Johnstone",
+      "away_team_id": 215236,
+      "away_team_name": "Aberdeen",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 153113,
+      "league_name": "Premiership",
+      "home_team_id": 1182823,
+      "home_team_name": "Falkirk",
+      "away_team_id": 1180270,
+      "away_team_name": "Dundee Utd",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 153113,
+      "league_name": "Premiership",
+      "home_team_id": 216087,
+      "home_team_name": "Dundee",
+      "away_team_id": 214385,
+      "away_team_name": "St. Mirren",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 153113,
+      "league_name": "Premiership",
+      "home_team_id": 210981,
+      "home_team_name": "Celtic",
+      "away_team_id": 218640,
+      "away_team_name": "Motherwell",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 153113,
+      "league_name": "Premiership",
+      "home_team_id": 213534,
+      "home_team_name": "Kilmarnock",
+      "away_team_id": 219491,
+      "away_team_name": "Rangers FC",
+      "date": "2026-12-26T17:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 252680,
+      "league_name": "Thai League 1",
+      "home_team_id": 2366564,
+      "home_team_name": "Buriram United",
+      "away_team_id": 2358054,
+      "away_team_name": "Bangkok United",
+      "date": "2026-12-26T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 252680,
+      "league_name": "Thai League 1",
+      "home_team_id": 2375925,
+      "home_team_name": "Prachuap",
+      "away_team_id": 2386137,
+      "away_team_name": "Ayutthaya FC",
+      "date": "2026-12-26T11:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 252680,
+      "league_name": "Thai League 1",
+      "home_team_id": 2374223,
+      "home_team_name": "Port FC",
+      "away_team_id": 8585672,
+      "away_team_name": "Uthai Thani",
+      "date": "2026-12-26T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 252680,
+      "league_name": "Thai League 1",
+      "home_team_id": 2358905,
+      "home_team_name": "Chiangrai United",
+      "away_team_id": 2381031,
+      "away_team_name": "Rayong FC",
+      "date": "2026-12-26T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 290124,
+      "league_name": "V.League 1",
+      "home_team_id": 3125656,
+      "home_team_name": "Ho Chi Minh City",
+      "away_team_id": 7796795,
+      "away_team_name": "Bình Phước",
+      "date": "2026-12-26T12:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 19070843,
+      "home_team_name": "Malut United",
+      "away_team_id": 15235386,
+      "away_team_name": "Dewa United",
+      "date": "2026-12-26T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 2084032,
+      "home_team_name": "Bali United",
+      "away_team_id": 2082330,
+      "away_team_name": "Persebaya Surabaya",
+      "date": "2026-12-26T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 3304366,
+      "home_team_name": "PSS Sleman",
+      "away_team_id": 8624818,
+      "away_team_name": "Persija Jakarta",
+      "date": "2026-12-26T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 9474116,
+      "home_team_name": "Persijap",
+      "away_team_id": 2078075,
+      "away_team_name": "PSM Makassar",
+      "date": "2026-12-26T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 22675679,
+      "home_team_name": "Garudayaksa",
+      "away_team_id": 21269827,
+      "away_team_name": "Adhyaksa",
+      "date": "2026-12-26T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 339482,
+      "league_name": "Premier League",
+      "home_team_id": 4270251,
+      "home_team_name": "Rahmatgonj MFS",
+      "away_team_id": 17684564,
+      "away_team_name": "Fortis",
+      "date": "2026-12-26T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 339482,
+      "league_name": "Premier League",
+      "home_team_id": 21629800,
+      "home_team_name": "Fakirerpool",
+      "away_team_id": 4266847,
+      "away_team_name": "Brothers Union",
+      "date": "2026-12-26T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 339482,
+      "league_name": "Premier League",
+      "home_team_id": 24193863,
+      "home_team_name": "City Club",
+      "away_team_id": 4263443,
+      "away_team_name": "Abahani",
+      "date": "2026-12-26T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 41632,
+      "home_team_name": "West Ham",
+      "away_team_id": 61205,
+      "away_team_name": "Norwich City",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 53546,
+      "home_team_name": "Sheffield United",
+      "away_team_id": 60354,
+      "away_team_name": "Middlesbrough",
+      "date": "2026-12-26T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 58652,
+      "home_team_name": "Bolton",
+      "away_team_id": 38228,
+      "away_team_name": "Burnley",
+      "date": "2026-12-26T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 33973,
+      "home_team_name": "Wolves",
+      "away_team_id": 65460,
+      "away_team_name": "Swansea",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 64609,
+      "home_team_name": "Stoke City",
+      "away_team_id": 1564071,
+      "away_team_name": "Wrexham",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 62056,
+      "home_team_name": "QPR",
+      "away_team_id": 48440,
+      "away_team_name": "Bristol City",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 50993,
+      "home_team_name": "Preston",
+      "away_team_id": 59503,
+      "away_team_name": "Derby",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 1153889,
+      "home_team_name": "Portsmouth FC",
+      "away_team_id": 33122,
+      "away_team_name": "Watford",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 1174313,
+      "home_team_name": "Lincoln",
+      "away_team_id": 51844,
+      "away_team_name": "West Brom",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 1136869,
+      "home_team_name": "Charlton",
+      "away_team_id": 35675,
+      "away_team_name": "Southampton",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 37377,
+      "home_team_name": "Cardiff",
+      "away_team_id": 50142,
+      "away_team_name": "Millwall",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 57801,
+      "home_team_name": "Blackburn",
+      "away_team_id": 46738,
+      "away_team_name": "Birmingham",
+      "date": "2026-12-26T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
