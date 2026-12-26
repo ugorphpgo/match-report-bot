@@ -1,0 +1,552 @@
+{
+  "top_events": [
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4688092,
+      "home_team_name": "Warri Wolves",
+      "away_team_id": 22467184,
+      "away_team_name": "Barau FC",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 23972603,
+      "home_team_name": "Ranchers Bees",
+      "away_team_id": 19220619,
+      "away_team_name": "Sporting Lagos",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4417474,
+      "home_team_name": "Plateau United",
+      "away_team_id": 4405560,
+      "away_team_name": "Enugu Rangers",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4415772,
+      "home_team_name": "Nasarawa United",
+      "away_team_id": 4401305,
+      "away_team_name": "Abia Warriors",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 22468035,
+      "home_team_name": "Kun Khalifat FC",
+      "away_team_id": 20860496,
+      "away_team_name": "Ikorodu City",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4412368,
+      "home_team_name": "Katsina United",
+      "away_team_id": 4403007,
+      "away_team_name": "Bendel Insurance",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4411517,
+      "home_team_name": "Kano Pillars",
+      "away_team_id": 4419176,
+      "away_team_name": "Rivers United FC",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 23971752,
+      "home_team_name": "Inter Lagos",
+      "away_team_id": 4416623,
+      "away_team_name": "Niger Tornadoes",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 4406411,
+      "home_team_name": "Enyimba",
+      "away_team_id": 4413219,
+      "away_team_name": "Kwara United",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 340333,
+      "league_name": "NPFL",
+      "home_team_id": 17709243,
+      "home_team_name": "Doma United",
+      "away_team_id": 4684688,
+      "away_team_name": "Shooting Stars",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 199067,
+      "league_name": "Premier League",
+      "home_team_id": 1342811,
+      "home_team_name": "Al Ahly",
+      "away_team_id": 1338556,
+      "away_team_name": "Al Ittihad",
+      "date": "2026-12-28T18:00:00.000Z",
+      "home_tier": "top",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 199067,
+      "league_name": "Premier League",
+      "home_team_id": 1341109,
+      "home_team_name": "El Mokawloon",
+      "away_team_id": 13387865,
+      "away_team_name": "Abu Qair Semad",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 199067,
+      "league_name": "Premier League",
+      "home_team_id": 1340258,
+      "home_team_name": "El Gouna",
+      "away_team_id": 11760753,
+      "away_team_name": "Ghazl El Mehalla",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 199067,
+      "league_name": "Premier League",
+      "home_team_id": 11763306,
+      "home_team_name": "Olympic El Qanah",
+      "away_team_id": 886675,
+      "away_team_name": "Petrojet",
+      "date": "2026-12-28T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 80778,
+      "league_name": "Primeira Liga",
+      "home_team_id": 181196,
+      "home_team_name": "FC Porto",
+      "away_team_id": 192259,
+      "away_team_name": "Nacional",
+      "date": "2026-12-28T20:45:00.000Z",
+      "home_tier": "top",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 80778,
+      "league_name": "Primeira Liga",
+      "home_team_id": 182898,
+      "home_team_name": "Marítimo",
+      "away_team_id": 185451,
+      "away_team_name": "SC Braga",
+      "date": "2026-12-28T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 80778,
+      "league_name": "Primeira Liga",
+      "home_team_id": 649246,
+      "home_team_name": "GIL Vicente",
+      "away_team_id": 205024,
+      "away_team_name": "Arouca",
+      "date": "2026-12-28T18:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 803277,
+      "home_team_name": "Sydney",
+      "away_team_id": 13233834,
+      "away_team_name": "Macarthur FC",
+      "date": "2026-12-28T08:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 329270,
+      "league_name": "Ligue 1",
+      "home_team_id": 3839645,
+      "home_team_name": "AFAD",
+      "away_team_id": 19218917,
+      "away_team_name": "Mouna",
+      "date": "2026-12-28T15:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 329270,
+      "league_name": "Ligue 1",
+      "home_team_id": 3847304,
+      "home_team_name": "SOA",
+      "away_team_id": 19219768,
+      "away_team_name": "Zoman",
+      "date": "2026-12-28T18:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 24275559,
+      "home_team_name": "Qamishli",
+      "away_team_id": 7756798,
+      "away_team_name": "Foutoua",
+      "date": "2026-12-28T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7757649,
+      "home_team_name": "Hottin",
+      "away_team_id": 7764457,
+      "away_team_name": "Shorta",
+      "date": "2026-12-28T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7755947,
+      "home_team_name": "Al Taliya SC",
+      "away_team_id": 23206703,
+      "away_team_name": "Damascus Al-ahli",
+      "date": "2026-12-28T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 6842824,
+      "home_team_name": "Jaish",
+      "away_team_id": 7759351,
+      "away_team_name": "Tishreen",
+      "date": "2026-12-28T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 6605395,
+      "home_team_name": "Worthing",
+      "away_team_id": 1547902,
+      "away_team_name": "Aldershot Town",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 1563220,
+      "home_team_name": "Woking",
+      "away_team_id": 1172611,
+      "away_team_name": "Yeovil Town",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 6597736,
+      "home_team_name": "Tamworth",
+      "away_team_id": 3996229,
+      "away_team_name": "Kidderminster Harriers",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 1562369,
+      "home_team_name": "Sutton United",
+      "away_team_id": 1141975,
+      "away_team_name": "Southend",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 6544974,
+      "home_team_name": "AFC Hornchurch",
+      "away_team_id": 1558114,
+      "away_team_name": "Boreham Wood",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 1567475,
+      "home_team_name": "FC Halifax Town",
+      "away_team_id": 1141124,
+      "away_team_name": "Scunthorpe",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 1167505,
+      "home_team_name": "Carlisle",
+      "away_team_id": 1163250,
+      "away_team_name": "Hartlepool",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 4000484,
+      "home_team_name": "Altrincham",
+      "away_team_id": 1548753,
+      "away_team_name": "Barrow",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 37377,
+      "league_name": "National League",
+      "home_team_id": 1565773,
+      "home_team_name": "AFC Fylde",
+      "away_team_id": 1552157,
+      "away_team_name": "Gateshead",
+      "date": "2026-12-28T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 162474,
+      "league_name": "A-League Women",
+      "home_team_id": 1680658,
+      "home_team_name": "Western Sydney Wanderers Women",
+      "away_team_id": 1677254,
+      "away_team_name": "Canberra United Women",
+      "date": "2026-12-28T06:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 2075522,
+      "home_team_name": "Arema FC",
+      "away_team_id": 3612428,
+      "away_team_name": "Persita",
+      "date": "2026-12-28T08:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 233958,
+      "league_name": "Liga 1",
+      "home_team_id": 2078926,
+      "home_team_name": "Pusamania Borneo",
+      "away_team_id": 2080628,
+      "away_team_name": "Persepam Madura Utd",
+      "date": "2026-12-28T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [
+    {
+      "league_id": 254382,
+      "league_name": "FA Cup",
+      "home_team_id": 17389267,
+      "home_team_name": "Warin Chamrap",
+      "away_team_id": 19053823,
+      "away_team_name": "Romklao United",
+      "date": "2026-12-28T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 262892,
+      "league_name": "First Division League (FDL)",
+      "home_team_id": 2504426,
+      "home_team_name": "Al Taee",
+      "away_team_id": 2515489,
+      "away_team_name": "Al Jeel",
+      "date": "2026-12-28T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 262892,
+      "league_name": "First Division League (FDL)",
+      "home_team_id": 8942241,
+      "home_team_name": "Al Jandal",
+      "away_team_id": 22430591,
+      "away_team_name": "Al Ula",
+      "date": "2026-12-28T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 262892,
+      "league_name": "First Division League (FDL)",
+      "home_team_id": 8938837,
+      "home_team_name": "Al Anwar",
+      "away_team_id": 2498469,
+      "away_team_name": "Al-Raed",
+      "date": "2026-12-28T14:50:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 309697,
+      "league_name": "Premier League",
+      "home_team_id": 17046314,
+      "home_team_name": "Ethiopian Medhin",
+      "away_team_id": 24208330,
+      "away_team_name": "Halaba Ketema",
+      "date": "2026-12-28T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 342886,
+      "league_name": "Sudani Premier League",
+      "home_team_id": 24461077,
+      "home_team_name": "Dabrosa Halfa",
+      "away_team_id": 24457673,
+      "away_team_name": "Al Merrikh El Girba",
+      "date": "2026-12-28T14:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 342886,
+      "league_name": "Sudani Premier League",
+      "home_team_id": 23249253,
+      "home_team_name": "Al Taqadom",
+      "away_team_id": 24456822,
+      "away_team_name": "Al Merreikh Port Sudan",
+      "date": "2026-12-28T14:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 342886,
+      "league_name": "Sudani Premier League",
+      "home_team_id": 21720857,
+      "home_team_name": "Al-Mergheni",
+      "away_team_id": 24455971,
+      "away_team_name": "Al Gash Kassala",
+      "date": "2026-12-28T14:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 345439,
+      "league_name": "National Soccer League",
+      "home_team_id": 4528955,
+      "home_team_name": "Musanze",
+      "away_team_id": 4521296,
+      "away_team_name": "Bugesera",
+      "date": "2026-12-28T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 6476043,
+      "home_team_name": "Tzeirey Tira",
+      "away_team_id": 5272729,
+      "away_team_name": "Maccabi Kiryat Malachi",
+      "date": "2026-12-28T15:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 3831986,
+      "home_team_name": "Ironi Nesher",
+      "away_team_id": 5387614,
+      "away_team_name": "Hapoel Beit Shean",
+      "date": "2026-12-28T18:35:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 5276984,
+      "home_team_name": "Maccabi Yavne",
+      "away_team_id": 5245497,
+      "away_team_name": "Hapoel Mahane Yehuda",
+      "date": "2026-12-28T18:40:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 5263368,
+      "home_team_name": "Maccabi Ashdod",
+      "away_team_id": 5231030,
+      "away_team_name": "Hapoel Azor",
+      "date": "2026-12-28T18:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
