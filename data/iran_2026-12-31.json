@@ -1,0 +1,409 @@
+{
+  "top_events": [
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 2501022,
+      "home_team_name": "Al-Ittihad FC",
+      "away_team_id": 2499320,
+      "away_team_name": "Al Taawoun FC",
+      "date": "2026-12-31T17:00:00.000Z",
+      "home_tier": "strong",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 2497618,
+      "home_team_name": "Al-Ettifaq",
+      "away_team_id": 2506128,
+      "away_team_name": "Al-Fayha FC",
+      "date": "2026-12-31T13:10:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 8943943,
+      "home_team_name": "Al Kholood",
+      "away_team_id": 2506979,
+      "away_team_name": "Al-Hazem",
+      "date": "2026-12-31T15:10:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 9294,
+      "league_name": "Friendlies",
+      "home_team_id": 16702510,
+      "home_team_name": "Iraq U20",
+      "away_team_id": 8776296,
+      "away_team_name": "Iran U20",
+      "date": "2026-12-31T12:00:00.000Z",
+      "own_national": "youth",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 801575,
+      "home_team_name": "Central Coast Mariners",
+      "away_team_id": 804979,
+      "away_team_name": "Melbourne City",
+      "date": "2026-12-31T08:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 330121,
+      "league_name": "League",
+      "home_team_id": 18882772,
+      "home_team_name": "Doqarah",
+      "away_team_id": 3859218,
+      "away_team_name": "Al Ramtha",
+      "date": "2026-12-31T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 23206703,
+      "home_team_name": "Damascus Al-ahli",
+      "away_team_id": 7757649,
+      "away_team_name": "Hottin",
+      "date": "2026-12-31T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 138646,
+      "league_name": "Primera División",
+      "home_team_id": 698604,
+      "home_team_name": "CS Cartaginés",
+      "away_team_id": 695200,
+      "away_team_name": "Deportivo Saprissa",
+      "date": "2026-12-31T02:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 1947021,
+      "home_team_name": "Club América",
+      "away_team_id": 1945319,
+      "away_team_name": "Santos Laguna",
+      "date": "2026-12-30T21:00:00.000Z",
+      "home_tier": "top",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 15570680,
+      "home_team_name": "Goiatuba",
+      "away_team_id": 1040706,
+      "away_team_name": "Gama",
+      "date": "2026-12-30T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 6613054,
+      "home_team_name": "Caxias",
+      "away_team_id": 8555887,
+      "away_team_name": "Passo Fundo",
+      "date": "2026-12-30T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 1027941,
+      "home_team_name": "ASA",
+      "away_team_id": 21115796,
+      "away_team_name": "Guaraní SE",
+      "date": "2026-12-30T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 6627521,
+      "home_team_name": "Treze",
+      "away_team_id": 11020383,
+      "away_team_name": "Palmeira",
+      "date": "2026-12-30T23:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 82480,
+      "league_name": "Taça de Portugal",
+      "home_team_id": 4037928,
+      "home_team_name": "Felgueiras 1932",
+      "away_team_id": 12876414,
+      "away_team_name": "Estrela da Amadora",
+      "date": "2026-12-31T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 94394,
+      "league_name": "Premier League",
+      "home_team_id": 302038,
+      "home_team_name": "The New Saints",
+      "away_team_id": 5497393,
+      "away_team_name": "Holywell",
+      "date": "2026-12-31T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 94394,
+      "league_name": "Premier League",
+      "home_team_id": 4178343,
+      "home_team_name": "Airbus UK",
+      "away_team_id": 304591,
+      "away_team_name": "GAP Connah S Quay FC",
+      "date": "2026-12-31T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 94394,
+      "league_name": "Premier League",
+      "home_team_id": 301187,
+      "home_team_name": "Cardiff Met",
+      "away_team_id": 307995,
+      "away_team_name": "Barry Town",
+      "date": "2026-12-31T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 94394,
+      "league_name": "Premier League",
+      "home_team_id": 1862772,
+      "home_team_name": "Ammanford AFC",
+      "away_team_id": 5514413,
+      "away_team_name": "Trefelin",
+      "date": "2026-12-31T14:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 159070,
+      "league_name": "Ligue 1",
+      "home_team_id": 776045,
+      "home_team_name": "CS Constantine",
+      "away_team_id": 771790,
+      "away_team_name": "MC Alger",
+      "date": "2026-12-31T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 162474,
+      "league_name": "A-League Women",
+      "home_team_id": 18971276,
+      "home_team_name": "Central Coast Mariners Women",
+      "away_team_id": 1678105,
+      "away_team_name": "Melbourne City Women",
+      "date": "2026-12-31T05:50:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 345439,
+      "league_name": "National Soccer League",
+      "home_team_id": 4521296,
+      "home_team_name": "Bugesera",
+      "away_team_id": 4518743,
+      "away_team_name": "APR",
+      "date": "2026-12-31T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 346290,
+      "league_name": "Professional League",
+      "home_team_id": 4542571,
+      "home_team_name": "Sur",
+      "away_team_id": 4536614,
+      "away_team_name": "Dhofar",
+      "date": "2026-12-31T12:45:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 346290,
+      "league_name": "Professional League",
+      "home_team_id": 4541720,
+      "home_team_name": "Sohar",
+      "away_team_id": 4540869,
+      "away_team_name": "Saham",
+      "date": "2026-12-31T15:20:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 347141,
+      "league_name": "Championship",
+      "home_team_id": 19183175,
+      "home_team_name": "Strabane Athletic",
+      "away_team_id": 4557889,
+      "away_team_name": "Warrenpoint Town",
+      "date": "2026-12-31T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 347141,
+      "league_name": "Championship",
+      "home_team_id": 4543422,
+      "home_team_name": "Ards",
+      "away_team_id": 4544273,
+      "away_team_name": "Ballinamallard United",
+      "date": "2026-12-31T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 15315380,
+      "home_team_name": "FC Jerusalem",
+      "away_team_id": 5283792,
+      "away_team_name": "Shimshon Tel Aviv",
+      "date": "2026-12-31T14:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 5227626,
+      "home_team_name": "Dimona",
+      "away_team_id": 5263368,
+      "away_team_name": "Maccabi Ashdod",
+      "date": "2026-12-31T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 422880,
+      "league_name": "Liga Alef",
+      "home_team_id": 19451240,
+      "home_team_name": "Ironi Beit Shemesh",
+      "away_team_id": 3828582,
+      "away_team_name": "Hapoel Marmorek",
+      "date": "2026-12-31T16:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 483301,
+      "league_name": "Ligi kuu Bara",
+      "home_team_id": 10373623,
+      "home_team_name": "Coastal Union",
+      "away_team_id": 10377878,
+      "away_team_name": "Mbeya City FC",
+      "date": "2026-12-31T11:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 483301,
+      "league_name": "Ligi kuu Bara",
+      "home_team_id": 10382133,
+      "home_team_name": "Polisi Tanzania",
+      "away_team_id": 5474416,
+      "away_team_name": "Simba",
+      "date": "2026-12-31T13:15:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 483301,
+      "league_name": "Ligi kuu Bara",
+      "home_team_id": 10374474,
+      "home_team_name": "JKT Tanzania",
+      "away_team_id": 18872560,
+      "away_team_name": "Mashujaa",
+      "date": "2026-12-31T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 608398,
+      "league_name": "Cup",
+      "home_team_id": 885824,
+      "home_team_name": "Zamalek SC",
+      "away_team_id": 883271,
+      "away_team_name": "Enppi",
+      "date": "2026-12-31T13:00:00.000Z",
+      "home_tier": "top",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 608398,
+      "league_name": "Cup",
+      "home_team_id": 882420,
+      "home_team_name": "Al Assiouty Sport",
+      "away_team_id": 13250854,
+      "away_team_name": "National Bank of Egypt",
+      "date": "2026-12-31T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 649246,
+      "league_name": "Premier League",
+      "home_team_id": 21103882,
+      "home_team_name": "N'Zidane",
+      "away_team_id": 13762305,
+      "away_team_name": "Kédia",
+      "date": "2026-12-31T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 649246,
+      "league_name": "Premier League",
+      "home_team_id": 22817796,
+      "home_team_name": "Nouakchott Academie",
+      "away_team_id": 15254108,
+      "away_team_name": "AC Douane",
+      "date": "2026-12-31T17:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 649246,
+      "league_name": "Premier League",
+      "home_team_id": 17420754,
+      "home_team_name": "Gendrim",
+      "away_team_id": 6869205,
+      "away_team_name": "SNIM",
+      "date": "2026-12-31T19:50:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
