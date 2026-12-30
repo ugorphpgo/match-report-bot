@@ -1,0 +1,521 @@
+{
+  "top_events": [
+    {
+      "league_id": 33973,
+      "league_name": "Premier League",
+      "home_team_id": 54397,
+      "home_team_name": "Leeds",
+      "away_team_id": 39079,
+      "away_team_name": "Everton",
+      "date": "2027-01-01T20:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 2501873,
+      "home_team_name": "Al-Nassr",
+      "away_team_id": 2495916,
+      "away_team_name": "Al-Hilal Saudi",
+      "date": "2027-01-01T16:30:00.000Z",
+      "home_tier": "top",
+      "away_tier": "top",
+      "top": true,
+      "top_reason": "pair"
+    },
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 8947347,
+      "home_team_name": "NEOM SC",
+      "away_team_id": 2493363,
+      "away_team_name": "Al-Ahli Saudi",
+      "date": "2027-01-01T14:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 262041,
+      "league_name": "Pro League",
+      "home_team_id": 2512085,
+      "home_team_name": "Abha",
+      "away_team_id": 2495065,
+      "away_team_name": "Al-Fateh SC",
+      "date": "2027-01-01T12:50:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 20942192,
+      "home_team_name": "Auckland",
+      "away_team_id": 807532,
+      "away_team_name": "Adelaide United",
+      "date": "2027-01-01T04:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 160772,
+      "league_name": "A-League",
+      "home_team_id": 799873,
+      "home_team_name": "Western Sydney Wanderers",
+      "away_team_id": 13233834,
+      "away_team_name": "Macarthur FC",
+      "date": "2027-01-01T08:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 24018557,
+      "home_team_name": "Ghaz Al Shamal",
+      "away_team_id": 21327695,
+      "away_team_name": "Diyala",
+      "date": "2027-01-01T13:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 17415648,
+      "home_team_name": "Karbala",
+      "away_team_id": 24314705,
+      "away_team_name": "Al Shorta",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 24018557,
+      "home_team_name": "Ghaz Al Shamal",
+      "away_team_id": 13231281,
+      "away_team_name": "Zakho",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 9421354,
+      "home_team_name": "Erbil",
+      "away_team_id": 13228728,
+      "away_team_name": "Al Karkh",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 17414797,
+      "home_team_name": "Duhok",
+      "away_team_id": 21328546,
+      "away_team_name": "Newroz",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 21327695,
+      "home_team_name": "Diyala",
+      "away_team_id": 6816443,
+      "away_team_name": "Al Quwa Al Jawiya",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 9418801,
+      "home_team_name": "Al-Talaba",
+      "away_team_id": 9424758,
+      "away_team_name": "Naft Maysan",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 9422205,
+      "home_team_name": "Naft",
+      "away_team_id": 22635682,
+      "away_team_name": "Mosul",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 9417099,
+      "home_team_name": "Al Minaa Basra",
+      "away_team_id": 6817294,
+      "away_team_name": "Al Zawra'a",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 21329397,
+      "home_team_name": "Al-Karma",
+      "away_team_id": 9416248,
+      "away_team_name": "Al Kahrabaa",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 462026,
+      "league_name": "Iraqi League",
+      "home_team_id": 24017706,
+      "home_team_name": "Al-jolan Sc",
+      "away_team_id": 22637384,
+      "away_team_name": "Gharraf",
+      "date": "2027-01-01T16:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7759351,
+      "home_team_name": "Tishreen",
+      "away_team_id": 6838569,
+      "away_team_name": "Al Wahda FC",
+      "date": "2027-01-01T12:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 13021935,
+      "home_team_name": "Horriya",
+      "away_team_id": 6842824,
+      "away_team_name": "Jaish",
+      "date": "2027-01-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7760202,
+      "home_team_name": "Wathba",
+      "away_team_id": 7754245,
+      "away_team_name": "Al Karama",
+      "date": "2027-01-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7756798,
+      "home_team_name": "Foutoua",
+      "away_team_id": 7755947,
+      "away_team_name": "Al Taliya SC",
+      "date": "2027-01-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 362459,
+      "league_name": "Premier League",
+      "home_team_id": 7755096,
+      "home_team_name": "Al Nawaeir",
+      "away_team_id": 24275559,
+      "away_team_name": "Qamishli",
+      "date": "2027-01-01T13:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "top_matches": [
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 48440,
+      "home_team_name": "Bristol City",
+      "away_team_id": 41632,
+      "away_team_name": "West Ham",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "strong"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 50142,
+      "home_team_name": "Millwall",
+      "away_team_id": 33973,
+      "away_team_name": "Wolves",
+      "date": "2027-01-01T12:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 1564071,
+      "home_team_name": "Wrexham",
+      "away_team_id": 58652,
+      "away_team_name": "Bolton",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 51844,
+      "home_team_name": "West Brom",
+      "away_team_id": 64609,
+      "away_team_name": "Stoke City",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 33122,
+      "home_team_name": "Watford",
+      "away_team_id": 62056,
+      "away_team_name": "QPR",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 65460,
+      "home_team_name": "Swansea",
+      "away_team_id": 1136869,
+      "away_team_name": "Charlton",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 35675,
+      "home_team_name": "Southampton",
+      "away_team_id": 37377,
+      "away_team_name": "Cardiff",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 61205,
+      "home_team_name": "Norwich City",
+      "away_team_id": 1174313,
+      "away_team_name": "Lincoln",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 60354,
+      "home_team_name": "Middlesbrough",
+      "away_team_id": 50993,
+      "away_team_name": "Preston",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 59503,
+      "home_team_name": "Derby",
+      "away_team_id": 57801,
+      "away_team_name": "Blackburn",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 46738,
+      "home_team_name": "Birmingham",
+      "away_team_id": 1153889,
+      "away_team_name": "Portsmouth FC",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 34824,
+      "league_name": "Championship",
+      "home_team_id": 38228,
+      "home_team_name": "Burnley",
+      "away_team_id": 53546,
+      "away_team_name": "Sheffield United",
+      "date": "2027-01-01T17:30:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "reserve": [
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 1968296,
+      "home_team_name": "Atlante FC",
+      "away_team_id": 1950425,
+      "away_team_name": "Puebla",
+      "date": "2026-12-31T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 1949574,
+      "home_team_name": "Querétaro",
+      "away_team_id": 1947872,
+      "away_team_name": "Necaxa",
+      "date": "2026-12-31T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 568401,
+      "league_name": "Friendlies Clubs",
+      "home_team_id": 1969998,
+      "home_team_name": "Atletico San Luis",
+      "away_team_id": 1969147,
+      "away_team_name": "Correcaminos Uat",
+      "date": "2026-12-31T21:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 1156442,
+      "home_team_name": "Wycombe",
+      "away_team_id": 39930,
+      "away_team_name": "Leicester",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 52695,
+      "home_team_name": "Wigan",
+      "away_team_id": 1143677,
+      "away_team_name": "Bradford",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 63758,
+      "home_team_name": "Sheffield Wednesday FC",
+      "away_team_id": 32271,
+      "away_team_name": "Huddersfield",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 45887,
+      "home_team_name": "Reading FC",
+      "away_team_id": 1147932,
+      "away_team_name": "Milton Keynes Dons",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 1169207,
+      "home_team_name": "Leyton Orient",
+      "away_team_id": 1139422,
+      "away_team_name": "Oxford United",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 1559816,
+      "home_team_name": "Bromley",
+      "away_team_id": 1164952,
+      "away_team_name": "Stevenage",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 1154740,
+      "home_team_name": "Blackpool",
+      "away_team_id": 1153038,
+      "away_team_name": "Doncaster",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 636481,
+      "home_team_name": "Barnsley",
+      "away_team_id": 1171760,
+      "away_team_name": "Notts County",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    },
+    {
+      "league_id": 35675,
+      "league_name": "League One",
+      "home_team_id": 1135167,
+      "home_team_name": "AFC Wimbledon",
+      "away_team_id": 1149634,
+      "away_team_name": "Peterborough",
+      "date": "2027-01-01T15:00:00.000Z",
+      "home_tier": "regular",
+      "away_tier": "regular"
+    }
+  ],
+  "national": [],
+  "widget_targets": {
+    "top_events": 24,
+    "top_matches": 12
+  }
+}
